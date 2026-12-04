@@ -31,7 +31,7 @@ With GigaEthernet (1 Gbps) wires with the routers (It will be green only when th
 **Total Base addresses**: $2^{[32 - 24]}$ = $2^{8}$ = $256$ addresses in the base `192.168.7.0/24` network
 
 For 4 subnets, 15 hosts:
-$256/4$ = **$64$ total addresses** for each subnet
+$256/4$ = **64 total addresses** for each subnet
 
 To have a subnet for 15 host addresses, we need:
 - 1 network address, 15 usable addresses (including default gateway, routers, switches, client devices), and 1 broadcast network.
