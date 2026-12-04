@@ -7,6 +7,8 @@
 <img width="1074" height="406" alt="image" src="https://github.com/user-attachments/assets/05d45c89-d854-418f-9914-3ed838b5ba2b" />
 
   
+
+
 **Objective**: Test my ability to configure 4 subnet blocks to routers given access to the cloud.
 
 
@@ -26,19 +28,19 @@ With GigaEthernet (1 Gbps) wires with the routers (It will be green only when th
 
 ## For this Lab:
 **Base Network**: `192.168.7.0/24`
-**Total Base addresses**: `2^{[32 - 24]}` = `2^{8}` = `256` addresses in the base `192.168.7.0/24` network
+**Total Base addresses**: $2^{[32 - 24]}$ = $2^{8}$ = $256$ addresses in the base `192.168.7.0/24` network
 
 For 4 subnets, 15 hosts:
-`256/4` = `**64 total addresses**` for each subnet
+$256/4$ = `**64 total addresses**` for each subnet
 
 To have a subnet for 15 host addresses, we need:
 - 1 network address, 15 usable addresses (including default gateway, routers, switches, client devices), and 1 broadcast network.
 
 So we need at least 17 addresses.
 
-To satisfy, we would use `32 [2^{5}] > 17`
+To satisfy, we would use $32 [2^{5}] > 17$
 
-Since we have 25, we have 5 host bits. `32 - 5` = `/27`
+Since we have 25, we have 5 host bits. $32 - 5$ = `/27`
 
 Subnet mask: `11111111 11111111 11111111 11100000` [`255.255.255.`[`128+64+32+0+0+0+0+0`] --> `255.255.255.224`]
 
