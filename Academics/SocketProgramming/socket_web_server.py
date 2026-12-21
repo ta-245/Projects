@@ -1,5 +1,5 @@
 '''
-Author: Tide Adewunmi [tidea21@vt.edu]
+Author: Tide Adewunmi
 ECE 5485 -- Networks and Protocols I
 Due: Sept 27, 2026
 
