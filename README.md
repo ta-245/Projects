@@ -17,7 +17,7 @@
 # Projects
 
 ## Personal
-- [VirtualBox Home Lab Windows 11 VM Setup](./Home-Lab/Windows11VM_Setup.md) <!-- --> <!-- - [Active Directory Lab Setup]():-->
+- [VirtualBox Home Lab Windows 11 VM Setup](https://github.com/ta-245/Projects/blob/main/Home%20Lab/Windows11VM_Setup.md) <!-- --> <!-- - [Active Directory Lab Setup]():-->
 - [Multi-Router Networking Lab](./Home-Lab/Networking/MultiRouting-Networking.md) <!-- -->
 
 <!---
