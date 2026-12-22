@@ -18,7 +18,7 @@
 
 ## Personal
 - [Home Lab: Windows 11 VM Setup in Virtualbox](./Home%20Lab/Windows11VM_Setup.md) <!-- --> <!-- - [Active Directory Lab Setup]():-->
-- [Multi-Router Networking Lab](./Home%20Lab/Networking/MultiRouting-Networking.md) <!-- -->
+- [Multi-Router & Subnetting Networking Lab](./Home%20Lab/Networking/MultiRouting-Networking.md) <!-- -->
 
 <!---
 ## Academic 
