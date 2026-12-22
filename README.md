@@ -3,7 +3,7 @@
 
 --->
 
-# Certificates  🪪
+# Certificates  🎖️
 
 - CompTIA A+ [Core 1 Passed Score: 740; Core 2 In Progress]
 - [ServiceNow Badges](https://learning.servicenow.com/lxp/en/pages/nl-public-resume?id=nl_public&user=tidea24552791848):
