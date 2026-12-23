@@ -123,7 +123,7 @@ Configure the switch, there are a few key commands to run in the CLI.
 
 
 ## Issues with Network and Fixes
-I might have to restructure the entire subnet. When setting up the router (`R1`), configuring the `interface gigabitethernet 0/1`, I got an IP address overlap message [`192.168.7.0 overlaps with GigabitEthernet0/0`]. This is a common mistake with beginners (like myself). This error is because I am mapping them on the same network [`255.255.255.224`]. 
+**Restructure the entire subnet**: When setting up the router (`R1`), configuring the `interface gigabitethernet 0/1`, I got an IP address overlap message [`192.168.7.0 overlaps with GigabitEthernet0/0`]. This is a common mistake with beginners (like myself). This error is because I am mapping them on the same network [`255.255.255.224`]. 
 
 To fix this, I need them on two different routes. Because I calculated this network to be 32 addresses to fit 15 usable addresses for each subnet, I need to set them to be in the 32 addresses, not the 17 addresses so it need to be: 
 - **Subnet 1:** `192.168.7.0` - `192.168.7.31` [32 addresses]
