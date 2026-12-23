@@ -40,7 +40,7 @@ So we need at least 17 addresses.
 
 To satisfy, we would use $32 [2^{5}] > 17$
 
-Since we have 25, we have 5 host bits. $32 - 5$ = `/27`
+Since we have $2^{5}$, we have 5 host bits. $32 - 5$ = `/27`
 
 Subnet mask: `11111111 11111111 11111111 11100000` [`255.255.255.`$[128+64+32+0+0+0+0+0]$ --> `255.255.255.224`]
 
